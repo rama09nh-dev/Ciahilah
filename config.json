@@ -1,8 +1,17 @@
 {
-  "server_host": "omhcserver.mbudhost.biz.id",
-  "server_port": 2178,
-  "update_available": true,
-  "version": "v2.0.1",
-  "notes": "Update perdana, fix bug.",
-  "apk_url": "https://t.me/+Lk3MlE_uMkUyNjdl"
+  "base_url": "http://omhcserver.mbudhost.biz.id:2178",
+  "firebase": {
+    "apiKey": "AIzaSyA8S13_0IXpJPn7OqpXqVsKJwG2-BaFYIU",
+    "appId": "1:937481949973:android:49acc88e67e615bde7cf1c",
+    "messagingSenderId": "937481949973",
+    "projectId": "notifikasi-7fa41",
+    "storageBucket": "notifikasi-7fa41.firebasestorage.app"
+  },
+  "update": {
+    "enabled": true,
+    "version": "2.0.0",
+    "apk_url": "https://www.mediafire.com/file/warx3m87y737wkt/apk_8270936182_1798434564357_app-release.apk/file",
+    "force": false,
+    "changelog": "Versi terbaru aplikasi."
+  }
 }
